@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="dark">
+<meta name="description" content="Can green light arrive as amber? A short independent film about a painting, a black hole and a simulation. English voice. Captions in 27 languages.">
+<meta property="og:title" content="Universe 2 · The Green Light"><meta property="og:type" content="video.other"><meta property="og:image" content="https://nutmiguelelias-blip.github.io/vida-universe-2/cover.jpg">
+<title>Universe 2 · The Green Light | V.I.D.A.</title>
+<style>
+:root{--bg:#050a0e;--card:#0e171b;--line:#27383e;--txt:#fff5e3;--mute:#b7c7c9;--green:#84f5ac;--orange:#ffc285}
+*{box-sizing:border-box}body{background:radial-gradient(ellipse at 15% 0,#12251d,transparent 58%),var(--bg);margin:0;color:var(--txt);min-height:100vh;font:16px/1.5 system-ui,"Segoe UI",sans-serif}
+main{margin:0 auto;width:min(95%,1460px);padding:23px 0 38px}
+header,.flex,footer,.toolbar,.links{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header,.flex,footer{justify-content:space-between}
+.mark,.clock,small{font:14px/1.55 Consolas,monospace}.mark{letter-spacing:.12em;color:var(--green);font-weight:bold;font-size:13px;text-transform:uppercase}.clock{color:var(--green);white-space:nowrap}h1,h2,p{margin:0}
+h1{font:normal clamp(31px,3.8vw,56px)/1.14 Georgia,serif;letter-spacing:-.045em;margin-top:5px}h1 em{font-weight:normal;color:var(--green)}h2{font-size:20px;font-weight:550}
+section{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.screen{display:grid;align-items:stretch;grid-template-columns:minmax(0,3fr) minmax(315px,1fr);gap:16px;margin-top:20px}
+#stage{display:flex;flex-direction:column;justify-content:center;background:#080e13}
+video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#03060a;cursor:pointer}
+#stage:fullscreen{border:0;border-radius:0;background:#020507}#stage:fullscreen video{min-height:0;height:calc(100vh - 182px);flex:1}
+#cap{padding:8px 6%;min-height:86px;background:#040b10;font:500 clamp(18px,1.55vw,26px)/1.4 system-ui,sans-serif;text-align:center;text-wrap:balance;display:grid;align-items:center;overflow-wrap:anywhere}
+#cap[lang=ur],#cap[lang=fa],#cap[lang=ar]{line-height:1.72}
+.controls{padding:6px 17px 13px;border-top:1px solid #172328}
+.toolbar{flex-wrap:nowrap;gap:9px}.filler{flex:1}
+button,select,.btn{font:inherit;font-size:15px;font-weight:500;border-radius:9px;border:1px solid var(--line);background:#14232a;color:var(--txt);min-height:44px;padding:7px 13px;cursor:pointer}button:hover,.btn:hover,select:hover{background:#223640}
+button:focus-visible,select:focus-visible,video:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #f4c480;outline-offset:2px}
+#play{background:var(--green);font-weight:700;color:#052012;min-width:91px;border:0}#play:hover{background:#afffd1}#full{font-size:23px;padding:3px 11px}
+input{cursor:pointer;accent-color:var(--green)}#time{width:100%;margin:1px 0 6px}#vol{width:75px}#language{min-width:202px;font-size:17px;max-width:100%}.cc label{display:block;margin-bottom:6px;font-size:14px;color:var(--mute)}
+#rail{display:flex;flex-direction:column;min-height:0}.head{padding:18px;border-bottom:1px solid var(--line)}.head p,.muted{color:var(--mute);font-size:14px}
+#list{overflow-y:auto;scrollbar-width:thin;scrollbar-color:#3b5156 transparent;min-height:230px;flex:1 1 0;position:relative;padding:8px}
+#list button{display:grid;grid-template-columns:43px minmax(0,1fr);gap:10px;width:100%;text-align:start;line-height:1.38;align-items:start;padding:12px 9px;border:1px solid transparent;background:transparent;font-size:14px;color:var(--mute)}
+#list button:hover{background:#1b2b2f}#list button.active{background:#133628;border-color:#32644f;color:var(--txt)}#list button.active small{color:var(--green)}small{font-size:13px;color:var(--orange)}
+#list span{overflow-wrap:anywhere}#list span[dir=rtl]{line-height:1.67}
+.links{gap:16px;font-size:14px}a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+footer{padding:14px 1px 20px;border-bottom:1px solid var(--line);font-size:14px}
+details{padding:14px 0}summary{color:var(--mute);cursor:pointer}details p{max-width:910px;margin:12px 0;color:var(--mute)}.fine{font-size:14px;color:#9bafb1;margin-top:12px}
+#err{color:#ffac82}.head h2{margin:6px 0 3px}
+@media(max-width:920px){.screen{grid-template-columns:1fr}#list{max-height:320px}.cc{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.cc label{margin:0}.head{padding:13px 18px}#cap{min-height:73px}}
+@media(max-width:575px){main{padding-top:14px;width:95%}header{gap:12px}h1{font-size:33px}#language{min-width:160px;font-size:16px;max-width:64%}.cc{width:100%;justify-content:space-between}.cc label{max-width:45%}.screen{margin-top:14px;gap:13px}.controls{padding:7px 8px}#cap{padding:7px 10px;min-height:100px;font-size:17px}#vol{display:none}.toolbar{gap:5px}.clock{font-size:12px}#play{min-width:64px}button{padding:7px 8px;font-size:14px}#full{padding:2px 7px}#list{max-height:320px}.links{gap:12px}footer{gap:9px}}
+</style></head><body><main>
+<header><div><div class="mark">V.I.D.A. &nbsp; / &nbsp; M87* &nbsp; · &nbsp; 01:54</div><h1>Universe 2 &nbsp;<em>The Green Light</em></h1></div>
+<div class="cc"><label for="language" id="ccname">Captions · 27 languages</label><select id="language" aria-label="Captions • Subtítulos"></select></div></header>
+<div class="screen">
+<section id="stage" aria-label="Film">
+<video id="film" src="Universe-2.mp4" poster="cover.jpg" playsinline controls preload="metadata" tabindex="0" aria-label="Universe 2 · The Green Light"></video>
+<div id="cap"></div><div class="controls">
+<input type="range" id="time" min="0" max="114" value="0" step=".005" aria-label="Playback position">
+<div class="toolbar"><button id="play">▶ Play</button><span id="clock" class="clock">0:00 / 1:54</span><span class="filler"></span>
+<button id="sound">Mute</button><input type="range" id="vol" min="0" max="1" step=".01" value="1" aria-label="Volume">
+<button id="full" aria-label="Full screen" title="Full screen">⛶</button></div></div><span id="err" role="status"></span>
+</section>
+<section id="rail"><div class="head"><div class="mark" id="tag">English voice</div><h2 id="scriptTitle">Transcript</h2><p id="hint">Select a line to hear it.</p></div><div id="list"></div></section>
+</div>
+<footer><div class="links"><a id="paint" href="#painting">▶ Painting · 0:07</a><a id="redshift" href="#shift">▶ Color shift · 0:56</a><a id="means" href="#means">▶ Frequencies · 1:06</a></div><div class="links"><a id="srt" download>Subtitles ↓</a><a id="wvt" download>VTT ↓</a><a id="credit" href="Credits.txt">Full credits ↗</a></div></footer>
+<details><summary id="about">About this experiment</summary><div id="context"></div></details>
+<div class="fine" id="fine">Independent simulation · English AI narration · Erik Satie, Gymnopédie No. 1 · Painting and coordination by Miguel</div>
+<noscript>The film has English titles. Enable JavaScript for the caption selector. <a href="captions/es.srt">Subtítulos en español</a></noscript>
+</main>
+<script src="captions.js"></script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),film=$('film'),lang=$('language'),db=U2CAPTIONS.languages,time=U2CAPTIONS.cues;
+const labels=Object.keys(db), fmt=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
+let current='',language='',index=-2,active=-1,raf=0,es=false;
+film.controls=false;
+for(const id of labels)lang.add(new Option(db[id].label,id));
+lang.add(new Option('Off · Sin subtítulos','off'));
+function best(){let key=new URLSearchParams(location.search).get('lang');if(labels.includes(key))return key;const l=(navigator.language||'en').toLowerCase();if(l.startsWith('zh'))return /tw|hk|mo|hant/.test(l)?'zh-Hant':'zh-Hans';let a=l.split('-')[0];return labels.includes(a)?a:'en'}
+function buttons(){
+ $('play').textContent=film.paused?(es?'▶ Ver':'▶ Play'):(es?'Ⅱ Pausa':'Ⅱ Pause');
+ $('sound').textContent=film.muted?(es?'Activar':'Unmute'):(es?'Silencio':'Mute');
+}
+function go(t,play=true){film.currentTime=Math.max(0,Math.min(t,114));sync();if(play)film.play().catch(()=>$('err').textContent=es?'Pulsa Ver para continuar.':'Press Play to continue.')}
+function change(id){
+ const off=id==='off';if(!off)current=id;else if(!current)current='en';
+ es=current==='es';language=off?'':current;const meta=db[current];
+ $('cap').style.display=off?'none':'grid';$('cap').lang=current;$('cap').dir=meta.rtl?'rtl':'ltr';
+ $('ccname').textContent=es?'Subtítulos · 27 idiomas':'Captions · 27 languages';
+ $('scriptTitle').textContent=meta.label;$('tag').textContent=es?'Voz en inglés':'English voice';
+ $('hint').textContent=es?'Pulsa una frase para escucharla.':'Select a line to hear it.';
+ $('srt').href='captions/'+current+'.srt';$('srt').textContent='SRT ↓';$('wvt').href='captions/'+current+'.vtt';
+ $('paint').textContent=es?'▶ Pintura · 0:07':'▶ Painting · 0:07';$('redshift').textContent=es?'▶ Color · 0:56':'▶ Color shift · 0:56';$('means').textContent=es?'▶ Frecuencias · 1:06':'▶ Frequencies · 1:06';
+ $('credit').textContent=es?'Créditos completos ↗':'Full credits ↗';
+ $('about').textContent=es?'Sobre este experimento':'About this experiment';
+ $('context').replaceChildren();
+ let pars=es?['El trabajo de la Dra. Katie Bouman en la reconstrucción computacional de M87* y los datos abiertos del Event Horizon Telescope inspiraron esta película. La fuente verde es una hipótesis artística. No se detectó otro universo.','Las dos longitudes de onda ópticas del relato son ejemplos. El EHT observó en radio. Una lámpara local con el mismo patrón daría la misma señal.','Subtítulos traducidos con ayuda de IA. El chino se ofrece en escritura simplificada y tradicional.']:['Dr. Katie Bouman’s work on the computational reconstruction of M87* and open Event Horizon Telescope data inspired this independent film. The green source is an artistic hypothesis. No other universe has been detected.','The two optical wavelengths are examples. The EHT observed in radio. A local lamp producing the same field could give the same signal.','Captions were translated with AI assistance. Chinese is available in simplified and traditional scripts.'];
+ for(let z of pars){let p=document.createElement('p');p.textContent=z;$('context').append(p)}
+ $('fine').textContent=es?'Simulación independiente · Voz sintética en inglés · Música de Erik Satie · Pintura y coordinación de Miguel':'Independent simulation · Synthetic English voice · Music by Erik Satie · Painting and coordination by Miguel';
+ const list=$('list');list.replaceChildren();meta.text.forEach((s,i)=>{let b=document.createElement('button'),t=document.createElement('small'),v=document.createElement('span');t.textContent=fmt(time[i][0]);v.textContent=s;v.lang=current;v.dir=meta.rtl?'rtl':'ltr';b.append(t,v);b.onclick=()=>go(time[i][0]+.009);list.append(b)});
+ buttons();index=-2;active=-1;sync()
+}
+function sync(){
+ const t=film.currentTime||0;$('time').value=t;$('clock').textContent=fmt(t)+' / 1:54';
+ const i=time.findIndex(([a,b])=>t>=a&&t<b);
+ if(i!==index){
+   $('cap').textContent=i<0||!language?'':db[current].text[i];index=i;
+   let el=$('list');
+   if(active>=0)el.children[active].classList.remove('active');
+   if(i>=0){const bt=el.children[i];bt.classList.add('active');if(!el.matches(':hover')&&!el.contains(document.activeElement)&&(bt.offsetTop<el.scrollTop||bt.offsetTop+bt.clientHeight>el.scrollTop+el.clientHeight))el.scrollTop=bt.offsetTop-30}
+   active=i
+ }
+}
+function tick(){sync();if(!film.paused)raf=requestAnimationFrame(tick)}
+function toggle(){if(film.paused)go(film.ended?0:film.currentTime);else film.pause()}
+$('play').onclick=toggle;film.onclick=toggle;film.onplay=()=>{cancelAnimationFrame(raf);buttons();tick()};film.onpause=()=>{buttons();sync()};film.ontimeupdate=film.onseeked=sync;
+film.onerror=()=>{$('err').textContent='Open Universe-2.mp4 in the same folder. / Abre el MP4 en la misma carpeta.'};
+$('time').oninput=()=>go(+$('time').value,false);
+$('sound').onclick=()=>{if(film.volume===0){film.volume=.6;film.muted=false}else film.muted=!film.muted};
+$('vol').oninput=()=>{film.volume=+$('vol').value;film.muted=!film.volume};
+film.onvolumechange=()=>{$('vol').value=film.muted?0:film.volume;buttons()};
+$('full').onclick=()=>{if(document.fullscreenElement)document.exitFullscreen();else if($('stage').requestFullscreen)$('stage').requestFullscreen().catch(()=>{});else if(film.webkitEnterFullscreen)film.webkitEnterFullscreen()};
+for(const [id,t] of [['paint',7],['redshift',56],['means',66]])$(id).onclick=e=>{e.preventDefault();go(t)};
+lang.onchange=()=>change(lang.value);
+document.addEventListener('keydown',e=>{if(e.target.closest('input,select,button,a,summary'))return;if(e.code==='Space'){e.preventDefault();toggle()}else if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();go(film.currentTime+(e.key==='ArrowLeft'?-5:5),false)}});
+lang.value=best();change(lang.value)
+</script></body></html>

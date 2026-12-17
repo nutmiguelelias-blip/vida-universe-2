@@ -1,0 +1,121 @@
+Dr. Katherine “Katie” Bouman, thank you for helping us see M87*.
+
+I painted a second light green. Could it reach us as amber?
+
+In this simulation, yes. But a lamp in our own universe can make the same image. How would you tell the two stories apart?
+
+UNIVERSE 2 · THE GREEN LIGHT
+
+At 0:07, my painting becomes a map of where the light comes from. I call that imagined source the “anti-universe.” It’s an artistic hypothesis. No second universe has been detected.
+
+At 0:56, a green line emitted at 532 nm reaches a distant observer at 590 nm in a face-on model. Gravity and orbital motion shift both colors by the same factor along a shared ray.
+
+At 1:06, something else happens. Average over the disk, and each color gives more weight to different regions. In the 70° example, the green source starts at the higher frequency. It finishes slightly lower by energy, but higher by photon count.
+
+Here is a way to challenge it. Set a nonspinning black hole, a thin emitting disk from 6 to 24 GM/c², a 70° inclination and a vertical field of 29 GM/c². Hold the gas fixed between comparisons. Replace the painting with uniform illumination. The ratio of the two full-spectrum mean frequencies should return to 590/532. What observation could distinguish two sources that produce the same local field?
+
+THE PEOPLE BEHIND THE FIRST IMAGE
+
+Dr. Bouman contributed to the computational reconstruction of M87*. The first image belongs to the Event Horizon Telescope collaboration. Thank you to the observers, engineers, researchers, staff and communities who made the 2017 observations possible.
+
+I wanted the names to be here. Katie is credited above. Below are the other names I could verify in the bylines of the six 2019 First M87 EHT Results papers, including contributors to the array and data processing. This is my independent film. These credits imply no endorsement.
+
+Kazunori Akiyama · Antxon Alberdi · Walter Alef · Juan-Carlos Algaba · Alexander Allardi · Rodrigo Amestica · Jadyn Anczarski · Keiichi Asada · Rebecca Azulay · Uwe Bach
+
+Anne-Kathrin Baczko · Frederick K. Baganoff · David Ball · Mislav Baloković · John Barrett · Christopher Beaudoin · Ilse van Bemmel · Bradford A. Benson · Ryan Berthold · Dan Bintley
+
+Lindy Blackburn · Jay M. Blanchard · Ray Blundell · Wilfred Boland · Geoffrey C. Bower · Michael Bremer · Christiaan D. Brinkerink · Roger Brissenden · Silke Britzen · Avery E. Broderick
+
+Dominique Broguiere · Thomas Bronzwaer · Sandra Bustamente · Do-Young Byun · Roger Cappallo · John E. Carlstrom · Edgar Castillo-Domínguez · Andrew Chael · Chi-kwan Chan · Chih-Cheng Chang
+
+Shu-Hao Chang · Song-Chu Chang · Koushik Chatterjee · Shami Chatterjee · Chung-Chen Chen · Ming-Tang Chen · Yongjun Chen (陈永军) · Ryan Chilson · Ilje Cho · Pierre Christian
+
+Tim C. Chuter · John E. Conway · James M. Cordes · Iain M. Coulson · Thomas M. Crawford · Geoffrey B. Crew · Joseph Crowley · Yuzhu Cui · Jordy Davelaar · John David
+
+Roger Deane · Jessica Dempsey · Mark Derome · Gregory Desvignes · Jason Dexter · Matthew Dexter · Sheperd S. Doeleman · Sven Dornbusch · Kevin A. Dudevoir · Sergio A. Dzib
+
+Ralph P. Eatough · Andreas Eckart · Chris Eckert · Neal R. Erickson · Wendeline B. Everett · Aaron Faber · Heino Falcke · Joseph R. Farah · Vernon Fath · Vincent L. Fish
+
+Thomas W. Folkers · Ed Fomalont · David C. Forbes · Raquel Fraga-Encinas · William T. Freeman · Robert Freund · Per Friberg · Christian M. Fromm · David M. Gale · Peter Galison
+
+Charles F. Gammie · Feng Gao · Roberto García · Gertie Geertsema · Olivier Gentaz · Boris Georgiev · Ciriaco Goddi · Roman Gold · José L. Gómez · Arturo I. Gómez-Ruiz
+
+David A. Graham · Christopher H. Greer · Ronald Grosslein · Minfeng Gu (顾敏峰) · Frédéric Gueth · Mark Gurwell · Kazuhiro Hada · Daryl Haggard · Nils W. Halverson · Chih-Chiang Han
+
+Kuo-Chang Han · Jinchi Hao · Yutaka Hasegawa · Michael H. Hecht · Jason W. Henning · Antonio Hernández-Gómez · Rubén Herrero-Illana · Ronald Hesper · Stefan Heyminck · Akihiko Hirota
+
+Luis C. Ho (何子山) · Paul Ho · James Hoge · Mareki Honma · Chih-Wei L. Huang · Lei Huang (黄磊) · Yau-De Huang · David H. Hughes · Shiro Ikeda · C. M. Violette Impellizzeri
+
+Makoto Inoue · Sara Issaoun · David J. James · Buell T. Jannuzi · Michael Janssen · Britton Jeter · Homin Jiang · Wu Jiang (江悟) · Michael D. Johnson · Svetlana Jorstad
+
+Taehyun Jung · Atish Kamble · Mansour Karami · Ramesh Karuppusamy · Tomohisa Kawashima · Garrett K. Keating · Ryan Keisler · Mark Kettenis · Jae-Young Kim · Jongsoo Kim
+
+Junhan Kim · Kimihiro Kimura · Motoki Kino · Jun Yi Koay · Patrick M. Koch · Yusuke Kono · Shoko Koyama · Carsten Kramer · Michael Kramer · Thomas P. Krichbaum
+
+Derek Kubo · Cheng-Yu Kuo · John Kuroda · Richard Lacasse · Robert A. Laing · Tod R. Lauer · Mariafelicia De Laurentis · Sang-Sung Lee · Erik M. Leitch · Chao-Te Li
+
+Yan-Rong Li (李彦荣) · Zhiyuan Li (李志远) · Lupin C.-C. Lin · Michael Lindqvist · Ching-Tang Liu · Kuan-Yu Liu · Kuo Liu · Elisabetta Liuzzo · Wen-Ping Lo · Andrei P. Lobanov
+
+Laurent Loinard · Colin Lonsdale · Li-Ming Lu · Ru-Sen Lu (路如森) · Nicholas R. MacDonald · Jirong Mao (毛基荣) · Sera Markoff · Daniel P. Marrone · Alan P. Marscher · Ralph G. Marson
+
+Pierre L. Martin-Cocher · Iván Martí-Vidal · Kyle D. Massingill · Satoki Matsushita · Lynn D. Matthews · Callie Matulonis · Martin P. McColl · Stephen R. McWhirter · Lia Medeiros · Karl M. Menten
+
+Hugo Messias · Zheng Meyer-Zhao · Daniel Michalik · Izumi Mizuno · Yosuke Mizuno · Alfredo Montaña · William Montgomerie · Matias Mora-Klein · James M. Moran · Kotaro Moriyama
+
+Monika Moscibrodzka · Dirk Muders · Cornelia Müller · Andrew Nadolski · Hiroshi Nagai · Neil M. Nagar · Masanori Nakamura · Ramesh Narayan · Gopal Narayanan · Iniyan Natarajan
+
+Santiago Navarro · Joseph Neilsen · Roberto Neri · Chi H. Nguyen · Chunchong Ni · Hiroaki Nishioka · Timothy Norton · Aristeidis Noutsos · Michael A. Nowak · George Nystrom
+
+Hideo Ogawa · Hiroki Okino · Héctor Olivares · Gisela N. Ortiz-León · Peter Oshiro · Tomoaki Oyama · Feryal Özel · Stephen Padin · Scott N. Paine · Daniel C. M. Palumbo
+
+Harriet Parsons · Nimesh Patel · Ue-Li Pen · Juan Peñalver · Dominic W. Pesce · Neil M. Phillips · Vincent Piétu · Richard Plambeck · Michael Poirier · Aleksandar PopStefanija
+
+Oliver Porth · Nicolas Pradel · Cora Prather · Jorge A. Preciado-López · Rurik A. Primiani · Dimitrios Psaltis · Hung-Yi Pu · Philippe A. Raffin · Alexandra S. Rahlin · Venkatessh Ramakrishnan
+
+Ramprasad Rao · Mark G. Rawlings · Alexander W. Raymond · George Reiland · Luciano Rezzolla · Bart Ripperda · Christopher Risacher · Freek Roelofs · Alan Rogers · Eduardo Ros
+
+Rodrigo Córdova Rosado · Mel Rose · Arash Roshanineshat · Helge Rottmann · Alan L. Roy · Ignacio Ruiz · Chet Ruszczyk · Benjamin R. Ryan · Kazi L. J. Rygl · Alejandro F. Sáez-Madaín
+
+Salvador Sánchez · David Sánchez-Arguelles · Mahito Sasada · Remi Sassella · Tuomas Savolainen · Pim Schellart · F. Peter Schloerb · Karl-Friedrich Schuster · Lijing Shao · Paul Shaw
+
+Zhiqiang Shen (沈志强) · Hotaka Shiokawa · Kevin M. Silva · Des Small · David R. Smith · William Snow · Bong Won Sohn · Jason SooHoo · Kamal Souccar · Don Sousa
+
+T. K. Sridharan · Ranjani Srinivasan · William Stahm · Antony A. Stark · Kyle Story · Fumie Tazaki · Paul Tiede · Remo P. J. Tilanus · Sjoerd T. Timmer · Michael Titus
+
+Kenji Toma · Pablo Torne · Tyler Trent · Sascha Trippe · Shuichiro Tsuda · Huib Jan van Langevelde · Daniel R. van Rossum · Laura Vertatschitsch · Jan Wagner · Craig Walther
+
+John Wardle · Ta-Shun Wei · Jonathan Weintroub · Norbert Wex · Robert Wharton · Nathan Whitehorn · Alan R. Whitney · Maciek Wielgus · George N. Wong · David P. Woody
+
+Jan G. A. Wouterloot · Melvin Wright · Qingwen Wu (吴庆文) · Paul Yamaguchi · André Young · Ken Young · Ziri Younsi · Chen-Yu Yu · Feng Yuan (袁峰) · Ye-Fei Yuan (袁业飞)
+
+Milagros Zeballos · J. Anton Zensus · Shuo Zhang · Guangyao Zhao · Shan-Shan Zhao · Ziyan Zhu · Lucy Ziurys
+
+THE OBSERVATORIES AND THE OPEN DATA
+
+ALMA, APEX, the IRAM 30-meter telescope, the James Clerk Maxwell Telescope, the Large Millimeter Telescope Alfonso Serrano in Mexico, the Submillimeter Array, the Submillimeter Telescope and the South Pole Telescope made up the 2017 array. I’m grateful to everyone working at those sites and at the correlators. The stations that can observe M87* depend on where they are on Earth.
+
+The EHT data are radio measurements. I chose the two optical wavelengths for the simulation.
+https://github.com/eventhorizontelescope/2019-D01-01
+
+The first two papers and their bylines
+https://doi.org/10.3847/2041-8213/ab0ec7
+https://doi.org/10.3847/2041-8213/ab0c96
+
+THE IDEAS AND THE TOOLS
+
+For the physics and the earlier M87* exploration, I drew on work by Albert Einstein, Karl Schwarzschild, Christian Doppler, Max Planck, R. C. Jennison, Thomas Müller, Jörg Frauendiener, Samuel E. Gralla, Daniel E. Holz and Robert M. Wald. The extended film also draws on P. C. Vaidya, Alex B. Nielsen, F. R. Tangherlini, Naoki Tsukamoto, Takao Kitamura, Koki Nakajima and Hideki Asada.
+
+Thank you to Ravi Parikh and the Physika team at Voyager. Physika drove 73 rotation markers. A separate ray tracer followed the light. Thanks to Jorrit Rouwe and Jolt Physics, the Manifold contributors, NVIDIA PhysX, Yann Collet and xxHash, YaoYuan and yyjson, and Pawel Bylica and intx.
+
+Thanks to Andrew Chael and the eht-imaging contributors for the array reference, Natural Earth for cartography, the International Commission on Illumination for the CIE 1931 color data used in the companion viewer, and BIPM and NIST for the reference constants.
+
+For the music, Erik Satie’s Gymnopédie No. 1, written in 1888. I used the public-domain score transcription by Evin Robertson for the Mutopia Project. The piano and strings were rendered for this film. Thanks to FreePats, Gonzalo, Roberto, Inma Martínez de Miguel, Claudia Marín Martínez, Sam Gossner and Versilian Studios for the instrument resources and recording support. Hans Zimmer’s work on Interstellar inspired an earlier edit. The music heard here is Satie.
+
+For the voice and the production tools, thank you to the people behind Kokoro, kokoro-onnx, ONNX Runtime, eSpeak NG, Hechizo HZ, FFmpeg, x264, Python, NumPy, SciPy, Pillow, C++, LLVM, Clang, JavaScript, Canvas, Web Workers, Chrome DevTools MCP and Playwright.
+
+I used OpenAI Codex for code, translation, graphics, editing and checks. Google Antigravity CLI and Gemini helped review the math and controls. The English narrator is synthetic.
+
+For everyone who shares a measurement, a tool or a question that someone else can build on, thank you.
+
+Painting, question and coordination by an amateur,
+Miguel
